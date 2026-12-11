@@ -1,5 +1,6 @@
 import Layout from "@/components/layout/Layout";
 import HeroSection from "@/components/home/HeroSection";
+import ProofStrip from "@/components/home/ProofStrip";
 import ServicesPreview from "@/components/home/ServicesPreview";
 import FeaturedWork from "@/components/home/FeaturedWork";
 import StatsCounter from "@/components/home/StatsCounter";
@@ -11,8 +12,9 @@ const Index = () => {
   return (
     <Layout>
       <HeroSection />
-      <ServicesPreview />
+      <ProofStrip />
       <FeaturedWork />
+      <ServicesPreview />
       <StatsCounter />
       <TestimonialsSection />
       <CTASection />

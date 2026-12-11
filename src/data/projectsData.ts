@@ -1,15 +1,11 @@
 import ecoHero from "@/assets/eco-hero.png";
 import lianHero from "@/assets/lian-hero.png";
 import catglobalHero from "@/assets/catglobal-hero.png";
-import vikHero from "@/assets/vik-hero.png";
-import gtHero from "@/assets/gt-hero.png";
 import urhuHero from "@/assets/urhu-hero.png";
-import honHero from "@/assets/hon-hero.png";
 import thmHero from "@/assets/thm-hero.png";
 import zunanyaHero from "@/assets/zunanya-hero.png";
 import swanilitaHero from "@/assets/swanilita-hero.png";
 import maybeenHero from "@/assets/maybeen-hero.png";
-import handygidiHero from "@/assets/handygidi-hero.png";
 import micdebHero from "@/assets/micdeb-hero.png";
 import joyaboHero from "@/assets/joyabo-hero.png";
 import woodCoffiePreview from "@/assets/portfolio-sites/wood-coffie-hero.jpg";
@@ -17,6 +13,10 @@ import mandariLive from "@/assets/portfolio-sites/live/mandari-construction-supp
 import africaTomorrowLive from "@/assets/portfolio-sites/live/africa-tomorrow.webp";
 import easeGraceLive from "@/assets/portfolio-sites/live/ease-n-grace-autos.webp";
 import samanadeLive from "@/assets/portfolio-sites/live/samanade-crd.webp";
+import awaAutoMallPreview from "@/assets/portfolio-sites/awa-auto-mall.svg";
+import floraCreationsPreview from "@/assets/portfolio-sites/flora-and-creations.svg";
+import jilmekConstructionsPreview from "@/assets/portfolio-sites/jilmek-constructions.svg";
+import ovcConstructionsPreview from "@/assets/portfolio-sites/ovc-constructions.svg";
 
 // ── Social Media Assets ──────────────────────────────────────────────────────
 import joyaboSm1 from "@/assets/Joyabo (1).jpeg";
@@ -129,56 +129,6 @@ const ALL_PROJECTS = [
     services: ["Brand Strategy", "Web Design", "CMS Integration", "Performance Optimisation"],
   },
   {
-    id: 4,
-    type: "web" as const,
-    slug: "viktrotech",
-    title: "Viktrotech",
-    category: "Waste Management",
-    image: vikHero,
-    link: "https://www.viktrotech.com/",
-    description: "Nigeria's premier bio-sewage and waste management company delivering innovative biological sewer treatment systems for homes and businesses.",
-    fullDescription:
-      "Viktrotech needed a digital presence that clearly communicated their specialized expertise in bio-sewage systems to a broad audience  from homeowners to commercial developers and NGOs. We built a platform that positions them as Nigeria's leading waste management innovator, showcasing their unique ability to design and install biological sewer treatment systems in both dry and waterlogged areas.",
-    tags: ["Waste Management", "Bio-Sewage", "Environmental Solutions"],
-    challenge:
-      "Translating a highly technical and niche service  biological sewage treatment systems  into a compelling digital experience that resonates with both individual homeowners and large commercial clients, while building trust in an industry where credibility is everything.",
-    solution:
-      "We structured the site around the environments Viktrotech serves  domestic, commercial, waterlogged, and dry areas  making it easy for any visitor to immediately see themselves in the solution. Clean visual storytelling and outcome-focused copy replaced technical jargon, highlighting environmental impact and reliability.",
-    results: [
-      "Launched January 2026  commercial enquiries coming in within the first weeks",
-      "Early visitor data shows strong time-on-site from target audiences",
-      "Key service pages already gaining traction in search results",
-    ],
-    year: "2026",
-    duration: "4 weeks",
-    services: ["Web Design", "Content Strategy", "SEO"],
-  },
-  {
-    id: 5,
-    type: "web" as const,
-    slug: "gt-green-petrochemical",
-    title: "GT Green Petrochemical",
-    category: "Corporate Website",
-    image: gtHero,
-    link: "https://www.gtgreenpetrochemical.com.ng/",
-    description: "Professional petrochemical company website showcasing industry leadership and sustainability.",
-    fullDescription:
-      "GT Green Petrochemical operates in one of Nigeria's most competitive industries. We built a website that positioned them as a modern, sustainability-focused leader  moving away from the typically dated aesthetic of the sector toward a clean, confident digital identity that appeals to international partners and investors.",
-    tags: ["Corporate", "Industrial", "Sustainability"],
-    challenge:
-      "The petrochemical industry has a reputation for outdated web presence. The client wanted to stand out while still appearing credible and established to large institutional partners.",
-    solution:
-      "We combined authoritative typography with clean, data-driven layouts and subtle green accents that nod to sustainability without feeling greenwashed. The investor relations section was built with a clear information hierarchy.",
-    results: [
-      "Launched January 2026 already generating interest from international partners",
-      "Brand perception noticeably elevated since the relaunch",
-      "Site passing Core Web Vitals with green scores from day one",
-    ],
-    year: "2026",
-    duration: "5 weeks",
-    services: ["Brand Positioning", "Web Design", "Content Writing", "Technical SEO"],
-  },
-  {
     id: 6,
     type: "web" as const,
     slug: "uruhu-solutions",
@@ -202,30 +152,6 @@ const ALL_PROJECTS = [
     year: "2026",
     duration: "4 weeks",
     services: ["UX Strategy", "Web Design", "Copywriting", "Analytics Setup"],
-  },
-  {
-    id: 7,
-    type: "web" as const,
-    slug: "honters-cruise",
-    title: "Honters Cruise",
-    category: "E-Commerce",
-    image: honHero,
-    link: "https://www.honterscruise.com.ng/",
-    description: "Premium cruise booking platform with seamless reservation system and travel packages.",
-    fullDescription:
-      "Honters Cruise is a premium travel brand offering curated cruise packages and travel experiences. We built a booking-first platform that makes discovering and reserving dream vacations as pleasurable as the trips themselves immersive visuals, clear package structures, and a streamlined reservation flow.",
-    tags: ["Travel", "Booking System", "E-Commerce"],
-    challenge:
-      "Travel is an aspiration-driven purchase. The site needed to inspire and sell simultaneously  creating emotional desire while also handling the practical complexity of a multi-variable booking system.",
-    solution:
-      "We led with cinematic imagery and destination storytelling, then transitioned into a clean booking funnel that reduces friction at each step.",
-    results: [
-      "Customers moving from browsing to booking faster than anticipated",
-      "Support queries minimal post-launch thanks to clear self-service information",
-    ],
-    year: "2026",
-    duration: "5 weeks",
-    services: ["Booking System"],
   },
   {
     id: 8,
@@ -324,30 +250,6 @@ const ALL_PROJECTS = [
     year: "2026",
     duration: "5 weeks",
     services: ["Product Design", "Manufacturing", "Web Design", "Customer Support"],
-  },
-  {
-    id: 12,
-    type: "web" as const,
-    slug: "handygidi-training-centre",
-    title: "HandyGidi Training Centre",
-    category: "Education & Training",
-    image: handygidiHero,
-    link: "https://handygiditrainingcentre.com",
-    description: "Abuja's practical digital & business skills academy offering hands-on training for career development.",
-    fullDescription:
-      "HandyGidi Training Centre is Abuja's leading hands-on digital and business skills academy, dedicated to equipping individuals with practical, job-ready skills. They offer a diverse range of courses including Computer Appreciation, AI & Data Analysis, Social Media Management, Graphic Design, Web Design, and Digital Marketing. The center focuses on transforming learners through practical application and real-world experience, ensuring high employability.",
-    tags: ["Education", "Training", "Digital Skills", "Business Skills", "Abuja"],
-    challenge:
-      "To effectively showcase a broad range of practical courses and attract students seeking career-oriented digital and business skills training in a competitive market.",
-    solution:
-      "Designed an engaging and informative website that highlights their diverse course offerings, success stories, and unique teaching methodology. Integrated clear calls-to-action for course exploration and enrollment, along with student testimonials.",
-    results: [
-      "Increased student inquiries and enrollments across various digital and business skill courses.",
-      "Established a strong online presence as a reputable training center in Abuja.",
-    ],
-    year: "2026",
-    duration: "4 weeks",
-    services: ["Web Design", "Content Strategy", "Course Management System Integration", "UI/UX Design"],
   },
   {
     id: 13,
@@ -489,6 +391,79 @@ const ALL_PROJECTS = [
     year: "2026",
     duration: "5 weeks",
     services: ["Information Architecture", "Web Design", "Development", "Content Structure"],
+  },
+
+  {
+    id: 27,
+    type: "web" as const,
+    slug: "awa-auto-mall",
+    title: "Awa Auto Mall",
+    category: "Automotive",
+    image: awaAutoMallPreview,
+    link: "https://www.awaautos.com/",
+    description: "A car sourcing website helping buyers in Ghana, Nigeria, and the UAE order vehicles from China.",
+    fullDescription: "Awa Auto Mall is a Guangzhou based vehicle sourcing business connecting buyers with cars and spare parts from China. The website presents searchable vehicle options and a clear sourcing request journey, from sending a make, model, and budget to reviewing details and confirming delivery arrangements.",
+    tags: ["Automotive", "Car Sourcing", "China", "Vehicle Catalogue"],
+    challenge: "Buyers ordering a car from another country need clear vehicle information and a simple way to start a sourcing request with confidence.",
+    solution: "We organised the experience around vehicle discovery, brand and model search, and a structured request form that captures market, vehicle, and budget.",
+    results: ["Clearer route from vehicle search to sourcing request", "Stronger presentation for cars sourced from China"],
+    year: "2026",
+    duration: "4 weeks",
+    services: ["Web Design", "Vehicle Catalogue", "Sourcing Request Flow", "Development"],
+  },
+  {
+    id: 28,
+    type: "web" as const,
+    slug: "flora-and-creations",
+    title: "Flora and Creations",
+    category: "Florist & Gifts",
+    image: floraCreationsPreview,
+    link: "https://www.floraandcreations.com/",
+    description: "An Abuja florist website presenting fresh bouquets and floral gifts, with same day delivery enquiries.",
+    fullDescription: "Flora and Creations is an Abuja based florist offering fresh roses, bouquets, wreaths, and gift items, with same day delivery promoted through its social channels. The website brings the floral collections into one place and gives customers a direct path to enquire and order.",
+    tags: ["Florist", "Bouquets", "Gifts", "Showcase Website"],
+    challenge: "Floral work shared only through social media is hard for new customers to browse, compare, and revisit when they are ready to order.",
+    solution: "We structured the presentation around the floral collections, clear product information, and direct enquiry actions.",
+    results: ["A central showcase for bouquets and floral work", "Clearer path from browsing to enquiry"],
+    year: "2026",
+    duration: "3 weeks",
+    services: ["Web Design", "Product Showcase", "Enquiry Flow", "Development"],
+  },
+  {
+    id: 29,
+    type: "web" as const,
+    slug: "jilmek-constructions",
+    title: "Jilmek Constructions",
+    category: "Roofing & Construction",
+    image: jilmekConstructionsPreview,
+    link: "https://www.jilmekroofingandconstruction.com/",
+    description: "A Techiman, Ghana roofing and construction website with roofing profiles, services, property listings, and free estimate requests.",
+    fullDescription: "JILMEK Roofing and Construction Ltd provides roofing, general construction, finishing works, and real estate services in Ghana and beyond, from roofing sheet supply and installation to complete building projects. The website presents roofing profiles including Long Span, Self-Lock, IBR, and IDT, alongside construction services, property listings, and free consultation and quotation requests.",
+    tags: ["Construction", "Corporate Website", "Services", "Enquiries"],
+    challenge: "Construction clients need to understand what a company does and how to reach it before they commit to a project conversation.",
+    solution: "We built a clear service led structure with direct contact and enquiry actions throughout.",
+    results: ["A more professional digital presence", "Clearer presentation of construction services"],
+    year: "2026",
+    duration: "4 weeks",
+    services: ["Web Design", "Service Presentation", "Enquiry Flow", "Development"],
+  },
+  {
+    id: 30,
+    type: "web" as const,
+    slug: "ovc-constructions",
+    title: "Ovc Constructions",
+    category: "Construction & Finishing",
+    image: ovcConstructionsPreview,
+    link: "https://www.ovcconstructions.com/",
+    description: "A Nigeria and Ghana construction and architectural finishing website with services, project gallery, and enquiry pathways.",
+    fullDescription: "OVC, Okechukwu Venatius Chibuike Ltd, provides construction, architectural finishing, and building maintenance services across Nigeria and Ghana, including painting and design, wall screeding, wallpaper installation, stucco finishing, paint production and sales, general construction, site supervision, contracting, and project management. The website organises the full service directory and project gallery around clear enquiry pathways.",
+    tags: ["Construction", "Corporate Website", "Services", "Enquiries"],
+    challenge: "Without a structured website, prospective clients have no central place to review services or make contact.",
+    solution: "We organised the website around services, business information, and direct enquiry actions.",
+    results: ["A central online presence for the business", "Simpler route for project enquiries"],
+    year: "2026",
+    duration: "4 weeks",
+    services: ["Web Design", "Service Presentation", "Enquiry Flow", "Development"],
   },
 
   // ── SOCIAL MEDIA PROJECTS ──────────────────────────────────────────────────
@@ -718,8 +693,6 @@ const ALL_PROJECTS = [
   },
 ];
 
-const REMOVED_PUBLIC_PROJECTS = new Set(["viktrotech", "handygidi-training-centre", "honters-cruise", "gt-green-petrochemical"]);
-
 type SafeCopy = {
   category: string;
   description: string;
@@ -882,6 +855,47 @@ const VERIFIED_CASE_STUDIES: Record<string, SafeCopy> = {
     tags: ["Advisory", "Corporate Website", "Professional Services"],
     services: ["Website Design & Development", "Advisory Content Structure", "Service Categories", "FAQ and Process Sections", "Consultation Pathways"],
   },
+
+  "awa-auto-mall": {
+    category: "Automotive Website / Vehicle Sourcing",
+    description: "A car sourcing website helping buyers in Ghana, Nigeria, and the UAE order vehicles from China.",
+    fullDescription: "Awa Auto Mall is a Guangzhou based vehicle sourcing business for cars and spare parts from China, serving buyers in markets including Ghana, Nigeria, and the UAE. Nosyra Digital developed the website presentation around searchable vehicle options and a structured sourcing request journey.",
+    challenge: "Buyers ordering vehicles internationally need verified details, clear options, and a simple request process.",
+    solution: "We organised vehicle discovery by brand, model, and type, with a sourcing request form capturing market, vehicle, and budget.",
+    results: ["Searchable vehicle presentation", "Structured sourcing request journey", "Clearer international buyer experience"],
+    tags: ["Automotive", "Vehicle Sourcing", "Catalogue", "Enquiries"],
+    services: ["Website Design & Development", "Vehicle Catalogue", "Sourcing Request Flow"],
+  },
+  "flora-and-creations": {
+    category: "Florist Website / Product Showcase",
+    description: "An Abuja florist website presenting fresh bouquets and floral gifts, with same day delivery enquiries.",
+    fullDescription: "Flora and Creations is an Abuja florist for fresh bouquets, wreaths, and gift items, also active on Instagram at @floraandcreations. Nosyra Digital developed the website showcase to organise the floral collections and direct customers to enquire about same day delivery.",
+    challenge: "Social media alone makes it difficult for customers to browse the full floral offering and return when ready to order.",
+    solution: "We structured the showcase around floral collections, product information, and direct enquiry actions.",
+    results: ["Central floral showcase", "Organised product presentation", "Clearer enquiry pathway"],
+    tags: ["Florist", "Bouquets", "Showcase", "Enquiries"],
+    services: ["Website Design & Development", "Product Showcase", "Enquiry Flow"],
+  },
+  "jilmek-constructions": {
+    category: "Corporate Website / Construction Services",
+    description: "A Techiman, Ghana roofing and construction website with roofing profiles, services, property listings, and free estimate requests.",
+    fullDescription: "JILMEK Roofing and Construction Ltd, based in Techiman in Ghana's Bono East Region, offers roofing solutions, building from foundation to finishing, finishing works, and real estate services. Nosyra Digital developed the website to present its roofing catalogue, construction services, and property listings with clear estimate and contact pathways.",
+    challenge: "Prospective construction clients need clear service information and an easy way to make contact.",
+    solution: "We built a service led structure with direct enquiry actions and a professional presentation.",
+    results: ["Professional digital presence", "Structured service information", "Clearer project enquiry pathway"],
+    tags: ["Construction", "Corporate Website", "Services"],
+    services: ["Website Design & Development", "Service Presentation", "Enquiry Flow"],
+  },
+  "ovc-constructions": {
+    category: "Corporate Website / Construction Services",
+    description: "A Nigeria and Ghana construction and architectural finishing website with services, project gallery, and enquiry pathways.",
+    fullDescription: "OVC (Okechukwu Venatius Chibuike Ltd) delivers construction, architectural finishing, and building maintenance in Nigeria and Ghana. Nosyra Digital developed the website to present its service directory, from painting, screeding, and wallpaper to general construction and project management, together with a project gallery and enquiry flow.",
+    challenge: "The business needed a central online presence where prospective clients can review services and make contact.",
+    solution: "We organised the presentation around services, business information, and direct enquiry actions.",
+    results: ["Central online presence", "Clear service presentation", "Simpler project enquiry route"],
+    tags: ["Construction", "Corporate Website", "Services"],
+    services: ["Website Design & Development", "Service Presentation", "Enquiry Flow"],
+  },
 };
 
 
@@ -912,7 +926,5 @@ const safeCopyFor = (project: (typeof ALL_PROJECTS)[number]): SafeCopy => {
   };
 };
 
-export const projects = ALL_PROJECTS
-  .filter((project) => !REMOVED_PUBLIC_PROJECTS.has(project.slug))
-  .map((project) => ({ ...project, ...safeCopyFor(project) }));
+export const projects = ALL_PROJECTS.map((project) => ({ ...project, ...safeCopyFor(project) }));
 export type Project = (typeof projects)[number];
