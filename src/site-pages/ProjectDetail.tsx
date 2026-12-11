@@ -120,6 +120,35 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
         </div>
       </div>
     </section>
+
+    {/* PROJECT GALLERY: 9 snapshot images */}
+    {"gallery" in project && project.gallery?.length ? (
+      <section className="pb-16 lg:pb-24" aria-label={`${project.title} project gallery`}>
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="mb-3 block font-mono text-xs uppercase tracking-[0.18em] text-[#29B6E8]">Project gallery</span>
+              <h2 className="text-3xl font-semibold tracking-tight text-[#16324F] dark:text-white lg:text-4xl">Desktop, mobile and presentation views</h2>
+            </div>
+            <span className="bg-[#16324F] px-3 py-1.5 font-mono text-xs font-semibold uppercase tracking-widest text-white">{project.gallery.length} images</span>
+          </div>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {project.gallery.map((img, i) => {
+              const labels = ["Desktop hero", "Desktop inner page", "Mobile hero", "Browser presentation", "Desktop and mobile presentation", "Layered presentation", "Desktop inner section", "Mobile inner page", "Split presentation"];
+              return (
+                <figure key={i} className="group overflow-hidden border border-border bg-card transition-colors hover:border-[#29B6E8]">
+                  <img src={imageSrc(img)} alt={`${project.title} ${labels[i] ?? `gallery image ${i + 1}`}`} loading="lazy" className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" />
+                  <figcaption className="flex items-center justify-between px-4 py-3 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                    <span>{labels[i] ?? `Image ${i + 1}`}</span>
+                    <span className="font-mono text-[#29B6E8]">{String(i + 1).padStart(2, "0")} / {String(project.gallery.length).padStart(2, "0")}</span>
+                  </figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    ) : null}
   </>
 );
 

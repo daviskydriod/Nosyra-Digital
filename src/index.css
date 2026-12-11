@@ -6,43 +6,43 @@
 
 @layer base {
   :root {
-    --navy: 218 63% 17%;
-    --navy-deep: 220 65% 8%;
-    --cyan: 197 85% 36%;
-    --cyan-glow: 197 85% 44%;
-    --teal: 175 75% 43%;
+    --navy: 210.5 56.4% 19.8%;
+    --navy-deep: 210.5 56.4% 19.8%;
+    --cyan: 195.7 80.6% 53.5%;
+    --cyan-glow: 195.7 80.6% 53.5%;
+    --teal: 195.7 80.6% 53.5%;
     --background: 0 0% 100%;
     --foreground: 222 47% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
-    --primary: 188 91% 38%;
+    --primary: 195.7 80.6% 53.5%;
     --primary-foreground: 0 0% 100%;
     --secondary: 210 40% 96%;
     --secondary-foreground: 222 47% 11%;
     --muted: 210 40% 96%;
     --muted-foreground: 215 16% 46%;
-    --accent: 188 91% 38%;
+    --accent: 195.7 80.6% 53.5%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 75% 58%;
     --destructive-foreground: 0 0% 100%;
     --border: 214 32% 89%;
     --input: 214 32% 89%;
-    --ring: 188 91% 38%;
+    --ring: 195.7 80.6% 53.5%;
     --radius: 0.875rem;
     --gradient-navy-cyan: hsl(var(--navy));
     --gradient-mesh: transparent;
     --shadow-glow: 0 0 60px hsl(var(--cyan) / .14);
     --shadow-card: 0 20px 60px hsl(222 47% 11% / .08);
-    --sidebar-background: 218 48% 12%;
+    --sidebar-background: 210.5 56.4% 19.8%;
     --sidebar-foreground: 210 30% 96%;
-    --sidebar-primary: 188 100% 49%;
-    --sidebar-primary-foreground: 220 65% 8%;
-    --sidebar-accent: 219 40% 16%;
+    --sidebar-primary: 195.7 80.6% 53.5%;
+    --sidebar-primary-foreground: 210.5 56.4% 19.8%;
+    --sidebar-accent: 210.5 56.4% 19.8%;
     --sidebar-accent-foreground: 210 30% 96%;
     --sidebar-border: 214 28% 24%;
-    --sidebar-ring: 188 100% 49%;
+    --sidebar-ring: 195.7 80.6% 53.5%;
   }
 
   * { @apply border-border; }
