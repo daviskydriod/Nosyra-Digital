@@ -18,6 +18,9 @@ import {
 } from "lucide-react";
 import { projects } from "@/data/projectsData";
 
+const liveLinkLabel = (link: string) =>
+  link.includes("instagram.com") ? "View on Instagram" : "Visit Live Site";
+
 // ─────────────────────────────────────────────────────────────────────────────
 // WEB PROJECT DETAIL  (unchanged layout)
 // ─────────────────────────────────────────────────────────────────────────────
@@ -59,10 +62,12 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
           {project.tags.map((tag) => (
             <span key={tag} className="px-4 py-1.5 bg-cyan/10 border border-cyan/20 rounded-full text-sm text-cyan">{tag}</span>
           ))}
-          <a href={project.link} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-2.5 bg-cyan text-primary-foreground font-semibold rounded-full shadow-[0_0_28px_hsl(var(--cyan)/0.35)] hover:shadow-[0_0_45px_hsl(var(--cyan)/0.55)] hover:scale-105 transition-all duration-300 text-sm">
-            Visit Live Site <ExternalLink className="w-4 h-4" />
-          </a>
+          {project.link ? (
+            <a href={project.link} target="_blank" rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-2.5 bg-cyan text-primary-foreground font-semibold rounded-full shadow-[0_0_28px_hsl(var(--cyan)/0.35)] hover:shadow-[0_0_45px_hsl(var(--cyan)/0.55)] hover:scale-105 transition-all duration-300 text-sm">
+              {liveLinkLabel(project.link)} <ExternalLink className="w-4 h-4" />
+            </a>
+          ) : null}
         </motion.div>
       </div>
     </section>
@@ -79,7 +84,7 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
               <span className="w-3 h-3 rounded-full bg-yellow-400/70" />
               <span className="w-3 h-3 rounded-full bg-green-400/70" />
               <div className="ml-3 flex-1 h-6 bg-background/60 rounded-md flex items-center px-3">
-                <span className="text-xs text-muted-foreground/50 font-mono truncate">{project.link}</span>
+                <span className="text-xs text-muted-foreground/50 font-mono truncate">{project.link || project.title}</span>
               </div>
             </div>
             <img src={imageSrc(project.image)} alt={`${project.title} website preview`} className="w-full object-cover max-h-[480px]" />
@@ -105,10 +110,12 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
                 ))}
               </div>
             </div>
-            <a href={project.link} target="_blank" rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-cyan text-primary-foreground font-semibold rounded-xl shadow-[0_0_24px_hsl(var(--cyan)/0.3)] hover:shadow-[0_0_40px_hsl(var(--cyan)/0.5)] hover:scale-105 transition-all duration-300 text-sm">
-              Visit Live Site <ExternalLink className="w-4 h-4" />
-            </a>
+            {project.link ? (
+              <a href={project.link} target="_blank" rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-cyan text-primary-foreground font-semibold rounded-xl shadow-[0_0_24px_hsl(var(--cyan)/0.3)] hover:shadow-[0_0_40px_hsl(var(--cyan)/0.5)] hover:scale-105 transition-all duration-300 text-sm">
+                {liveLinkLabel(project.link)} <ExternalLink className="w-4 h-4" />
+              </a>
+            ) : null}
           </motion.div>
         </div>
       </div>

@@ -41,7 +41,7 @@ The site should feel like a founder-led digital studio: clear, measured, modern,
 - Branding and social media design remain complementary services.
 - Remove newsletter subscription functionality.
 - Add a labelled Google Business Profile button using the exact supplied URL.
-- Remove public portfolio visibility for Viktrotech, HandyGidi, Honters Cruise, and GT Green Petrochemical, including cards and public detail resolution.
+- Removed projects stay out of the public portfolio entirely, including cards and public detail resolution.
 - Do not introduce future Nosyra Flow, SupplyOS, WorkOS, ClientOS, MarketOS, ERP, or automation demonstrations as completed work.
 
 ## Material constraints

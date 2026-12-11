@@ -23,7 +23,7 @@
 ## Portfolio
 
 - [ ] Remove project numbering from public portfolio sections and cards.
-- [ ] Remove Viktrotech, HandyGidi Training Centre, Honters Cruise, and GT Green Petrochemical from public portfolio visibility.
+- [x] Remove withdrawn projects from public portfolio visibility and portfolio data.
 - [ ] Ensure removed project slugs do not render public detail pages.
 - [ ] Keep portfolio descriptions factual and avoid unsupported platform claims.
 - [ ] Keep web and digital experiences more prominent than social content kits.
