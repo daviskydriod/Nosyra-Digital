@@ -1,4 +1,4 @@
-import { imageSrc } from "@/lib/image";
+import { imageSrc, type ImageSource } from "@/lib/image";
 import { usePathname, Link } from "@/lib/navigation";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
@@ -15,20 +15,122 @@ import {
   Sparkles,
   LayoutGrid,
   Globe,
+  X,
+  ChevronLeft,
+  ChevronRight,
+  Expand,
 } from "lucide-react";
 import { projects } from "@/data/projectsData";
 
 const liveLinkLabel = (link: string) =>
   link.includes("instagram.com") ? "View on Instagram" : "Visit Live Site";
 
+
+const GALLERY_LABELS = [
+  "Browser presentation",
+  "Desktop and mobile presentation",
+  "Layered presentation",
+  "Split presentation",
+];
+
+const ImageLightbox = ({
+  images,
+  index,
+  title,
+  onClose,
+  onNavigate,
+}: {
+  images: ImageSource[];
+  index: number;
+  title: string;
+  onClose: () => void;
+  onNavigate: (next: number) => void;
+}) => {
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onClose();
+      if (event.key === "ArrowRight") onNavigate((index + 1) % images.length);
+      if (event.key === "ArrowLeft") onNavigate((index - 1 + images.length) % images.length);
+    };
+    document.addEventListener("keydown", onKey);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [index, images.length, onClose, onNavigate]);
+
+  return (
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label={`${title} enlarged image viewer`}
+      className="fixed inset-0 z-[10000] flex flex-col bg-[#16324F]"
+      onClick={onClose}
+    >
+      <div className="flex items-center justify-between gap-4 px-4 py-3 text-white sm:px-6">
+        <div className="min-w-0">
+          <p className="truncate text-sm font-semibold">{title}</p>
+          <p className="text-xs uppercase tracking-wider text-[#29B6E8]">
+            {GALLERY_LABELS[index] ?? `Image ${index + 1}`} · {index + 1} / {images.length}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close enlarged view"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+        >
+          <X className="h-5 w-5" />
+        </button>
+      </div>
+      <div
+        className="relative flex flex-1 items-center justify-center px-2 pb-4 sm:px-16"
+        onClick={(event) => event.stopPropagation()}
+      >
+        <img
+          src={imageSrc(images[index])}
+          alt={`${title} ${GALLERY_LABELS[index] ?? "presentation"} enlarged`}
+          decoding="async"
+          className="max-h-full max-w-full object-contain"
+        />
+        {images.length > 1 ? (
+          <>
+            <button
+              type="button"
+              aria-label="Previous image"
+              onClick={() => onNavigate((index - 1 + images.length) % images.length)}
+              className="absolute left-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:left-4"
+            >
+              <ChevronLeft className="h-5 w-5" />
+            </button>
+            <button
+              type="button"
+              aria-label="Next image"
+              onClick={() => onNavigate((index + 1) % images.length)}
+              className="absolute right-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:right-4"
+            >
+              <ChevronRight className="h-5 w-5" />
+            </button>
+          </>
+        ) : null}
+      </div>
+    </div>
+  );
+};
+
 // ─────────────────────────────────────────────────────────────────────────────
 // WEB PROJECT DETAIL  (unchanged layout)
 // ─────────────────────────────────────────────────────────────────────────────
-const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
+const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => {
+  const gallery: ImageSource[] = "gallery" in project && project.gallery?.length ? project.gallery : [project.image];
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  return (
   <>
     {/* HERO */}
     <section className="relative overflow-hidden pt-36 pb-20 lg:pb-24">
-      <div className="absolute inset-0 bg-gradient-mesh" />
       <div className="absolute -top-20 left-1/4 w-[600px] h-[600px] bg-cyan/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-cyan/4 rounded-full blur-[100px] pointer-events-none" />
 
@@ -87,7 +189,10 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
                 <span className="text-xs text-muted-foreground/50 font-mono truncate">{project.link || project.title}</span>
               </div>
             </div>
-            <img src={imageSrc(project.image)} alt={`${project.title} website preview`} className="w-full object-cover max-h-[480px]" />
+            <button type="button" onClick={() => setLightboxIndex(Math.min(1, gallery.length - 1))} aria-label={`Enlarge ${project.title} presentation image`} className="group relative block w-full cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#29B6E8]">
+              <img src={imageSrc(project.image)} alt={`${project.title} website preview`} decoding="async" fetchPriority="high" className="w-full object-cover max-h-[480px]" />
+              <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 bg-[#16324F] px-3 py-1.5 text-xs font-semibold text-white opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100"><Expand className="h-3.5 w-3.5 text-[#29B6E8]" /> Enlarge</span>
+            </button>
           </motion.div>
 
           <motion.div initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: "-60px" }}
@@ -121,36 +226,51 @@ const WebProjectDetail = ({ project }: { project: (typeof projects)[0] }) => (
       </div>
     </section>
 
-    {/* PROJECT GALLERY: 9 snapshot images */}
+    {/* PROJECT GALLERY: Dribbble style presentation images only */}
     {"gallery" in project && project.gallery?.length ? (
       <section className="pb-16 lg:pb-24" aria-label={`${project.title} project gallery`}>
         <div className="container mx-auto px-4 lg:px-8">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
               <span className="mb-3 block font-mono text-xs uppercase tracking-[0.18em] text-[#29B6E8]">Project gallery</span>
-              <h2 className="text-3xl font-semibold tracking-tight text-[#16324F] dark:text-white lg:text-4xl">Desktop, mobile and presentation views</h2>
+              <h2 className="text-3xl font-semibold tracking-tight text-[#16324F] dark:text-white lg:text-4xl">Presentation views</h2>
             </div>
             <span className="bg-[#16324F] px-3 py-1.5 font-mono text-xs font-semibold uppercase tracking-widest text-white">{project.gallery.length} images</span>
           </div>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {project.gallery.map((img, i) => {
-              const labels = ["Desktop hero", "Desktop inner page", "Mobile hero", "Browser presentation", "Desktop and mobile presentation", "Layered presentation", "Desktop inner section", "Mobile inner page", "Split presentation"];
-              return (
-                <figure key={i} className="group overflow-hidden border border-border bg-card transition-colors hover:border-[#29B6E8]">
-                  <img src={imageSrc(img)} alt={`${project.title} ${labels[i] ?? `gallery image ${i + 1}`}`} loading="lazy" className="aspect-[4/3] w-full object-cover transition duration-700 group-hover:scale-105" />
-                  <figcaption className="flex items-center justify-between px-4 py-3 text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                    <span>{labels[i] ?? `Image ${i + 1}`}</span>
-                    <span className="font-mono text-[#29B6E8]">{String(i + 1).padStart(2, "0")} / {String(project.gallery.length).padStart(2, "0")}</span>
-                  </figcaption>
-                </figure>
-              );
-            })}
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {project.gallery.map((img, i) => (
+              <figure key={i} className="group overflow-hidden border border-border bg-card transition-colors hover:border-[#29B6E8]">
+                <button
+                  type="button"
+                  onClick={() => setLightboxIndex(i)}
+                  aria-label={`Enlarge ${project.title} ${GALLERY_LABELS[i] ?? `image ${i + 1}`}`}
+                  className="relative block w-full cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#29B6E8]"
+                >
+                  <img src={imageSrc(img)} alt={`${project.title} ${GALLERY_LABELS[i] ?? `gallery image ${i + 1}`}`} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+                  <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 bg-[#16324F] px-3 py-1.5 text-xs font-semibold text-white opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100"><Expand className="h-3.5 w-3.5 text-[#29B6E8]" /> Enlarge</span>
+                </button>
+                <figcaption className="flex items-center justify-between px-4 py-3 text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                  <span>{GALLERY_LABELS[i] ?? `Image ${i + 1}`}</span>
+                  <span className="font-mono text-[#29B6E8]">{String(i + 1).padStart(2, "0")} / {String(project.gallery.length).padStart(2, "0")}</span>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>
     ) : null}
+    {lightboxIndex !== null ? (
+      <ImageLightbox
+        images={gallery}
+        index={lightboxIndex}
+        title={project.title}
+        onClose={() => setLightboxIndex(null)}
+        onNavigate={setLightboxIndex}
+      />
+    ) : null}
   </>
-);
+  );
+};
 
 // ─────────────────────────────────────────────────────────────────────────────
 // SOCIAL PROJECT DETAIL  — editorial magazine layout

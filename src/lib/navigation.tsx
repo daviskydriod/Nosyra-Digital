@@ -11,11 +11,12 @@ export interface LinkProps extends Omit<AnchorHTMLAttributes<HTMLAnchorElement>,
   to: string;
   replace?: boolean;
   scroll?: boolean;
+  prefetch?: boolean;
   children?: ReactNode;
 }
 
-export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link({ to, replace, scroll, children, ...props }, ref) {
-  const linkProps: NextLinkProps = { href: to, ...(replace !== undefined ? { replace } : {}), ...(scroll !== undefined ? { scroll } : {}) };
+export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link({ to, replace, scroll, prefetch = true, children, ...props }, ref) {
+  const linkProps: NextLinkProps = { href: to, prefetch, ...(replace !== undefined ? { replace } : {}), ...(scroll !== undefined ? { scroll } : {}) };
   return <NextLink ref={ref} {...linkProps} {...props}>{children}</NextLink>;
 });
 

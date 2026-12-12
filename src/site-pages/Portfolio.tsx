@@ -230,6 +230,13 @@ const Portfolio = () => {
   );
 };
 
+const preloadImage = (src: string) => {
+  if (typeof window === "undefined") return;
+  const img = new window.Image();
+  img.decoding = "async";
+  img.src = src;
+};
+
 const WorkCard = ({
   project,
   className,
@@ -247,6 +254,10 @@ const WorkCard = ({
   >
     <Link
       to={`/portfolio/${project.slug}`}
+      prefetch
+      onMouseEnter={() => preloadImage(imageSrc(project.image))}
+      onFocus={() => preloadImage(imageSrc(project.image))}
+      onTouchStart={() => preloadImage(imageSrc(project.image))}
       className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-cyan"
       aria-label={`View the ${project.title} case study`}
     >
@@ -258,7 +269,9 @@ const WorkCard = ({
         <img
           src={imageSrc(project.image)}
           alt={`${project.title} website preview`}
-          loading="lazy"
+          loading={lead ? "eager" : "lazy"}
+          decoding="async"
+          fetchPriority={lead ? "high" : "auto"}
           className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-[#16324F]/45 transition group-hover:bg-[#16324F]/30" />
@@ -308,6 +321,10 @@ const WorkCard = ({
         </div>
         <Link
           to={`/portfolio/${project.slug}`}
+          prefetch
+          onMouseEnter={() => preloadImage(imageSrc(project.image))}
+          onFocus={() => preloadImage(imageSrc(project.image))}
+          onTouchStart={() => preloadImage(imageSrc(project.image))}
           className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full bg-cyan px-4 py-2 text-xs font-semibold text-white transition hover:bg-cyan-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan focus-visible:ring-offset-2"
         >
           View case study <ArrowRight className="h-3.5 w-3.5" />
@@ -339,6 +356,7 @@ const SocialCard = ({ project }: { project: (typeof projects)[number] }) => {
                 src={imageSrc(img)}
                 alt=""
                 loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
             ))}

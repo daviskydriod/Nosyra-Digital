@@ -1,6 +1,6 @@
 "use client";
 
-import { lazy, Suspense, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { usePathname } from "@/lib/navigation";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -76,7 +76,17 @@ const RouteView = () => {
 };
 
 const App = () => {
-  const [isLoading, setIsLoading] = useState(true);
+  // Show the brand preloader only on the first page load of a session.
+  // The catch-all route remounts App on navigation, so without this guard
+  // every click (for example View case study) waited on the 2.5s preloader.
+  const [isLoading, setIsLoading] = useState(() => {
+    if (typeof window === "undefined") return false;
+    return sessionStorage.getItem("nosyra-preloader-shown") !== "1";
+  });
+
+  useEffect(() => {
+    if (!isLoading) sessionStorage.setItem("nosyra-preloader-shown", "1");
+  }, [isLoading]);
 
   return (
     <QueryClientProvider client={queryClient}>
