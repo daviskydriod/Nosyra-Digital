@@ -66,10 +66,10 @@ const ImageLightbox = ({
       role="dialog"
       aria-modal="true"
       aria-label={`${title} enlarged image viewer`}
-      className="fixed inset-0 z-[10000] flex flex-col bg-[#16324F]"
+      className="fixed inset-0 z-[10000] flex h-[100dvh] max-h-[100dvh] flex-col overflow-hidden bg-[#16324F]"
       onClick={onClose}
     >
-      <div className="flex items-center justify-between gap-4 px-4 py-3 text-white sm:px-6">
+      <div className="flex shrink-0 items-center justify-between gap-4 px-4 py-3 text-white sm:px-6">
         <div className="min-w-0">
           <p className="truncate text-sm font-semibold">{title}</p>
           <p className="text-xs uppercase tracking-wider text-[#29B6E8]">
@@ -86,14 +86,18 @@ const ImageLightbox = ({
         </button>
       </div>
       <div
-        className="relative flex flex-1 items-center justify-center px-2 pb-4 sm:px-16"
+        className="relative flex min-h-0 w-full flex-1 items-center justify-center overflow-hidden px-4 pb-20 pt-2 sm:px-20 sm:pb-6"
         onClick={(event) => event.stopPropagation()}
       >
         <img
           src={imageSrc(images[index])}
           alt={`${title} ${GALLERY_LABELS[index] ?? "presentation"} enlarged`}
           decoding="async"
-          className="max-h-full max-w-full object-contain"
+          className="block h-auto w-auto object-contain"
+          style={{
+            maxWidth: "min(92vw, 100%)",
+            maxHeight: "calc(100dvh - 140px)",
+          }}
         />
         {images.length > 1 ? (
           <>
@@ -101,7 +105,7 @@ const ImageLightbox = ({
               type="button"
               aria-label="Previous image"
               onClick={() => onNavigate((index - 1 + images.length) % images.length)}
-              className="absolute left-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:left-4"
+              className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:bottom-auto sm:left-4 sm:top-1/2 sm:-translate-y-1/2"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -109,7 +113,7 @@ const ImageLightbox = ({
               type="button"
               aria-label="Next image"
               onClick={() => onNavigate((index + 1) % images.length)}
-              className="absolute right-2 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:right-4"
+              className="absolute bottom-4 right-4 flex h-11 w-11 items-center justify-center rounded-full bg-white text-[#16324F] transition hover:bg-[#29B6E8] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:bottom-auto sm:right-4 sm:top-1/2 sm:-translate-y-1/2"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
