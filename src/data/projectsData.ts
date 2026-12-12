@@ -20,176 +20,81 @@ import ovcConstructionsPreview from "@/assets/portfolio-sites/ovc-constructions.
 
 
 // Portfolio snapshot galleries: 9 images per web project
-import africaTomorrowImg01 from "@/assets/portfolio/africa-tomorrow/01-desktop-hero.jpg";
-import africaTomorrowImg02 from "@/assets/portfolio/africa-tomorrow/02-desktop-inner.jpg";
-import africaTomorrowImg03 from "@/assets/portfolio/africa-tomorrow/03-mobile-hero.jpg";
 import africaTomorrowImg04 from "@/assets/portfolio/africa-tomorrow/04-presentation-browser.jpg";
 import africaTomorrowImg05 from "@/assets/portfolio/africa-tomorrow/05-presentation-desktop-mobile.jpg";
 import africaTomorrowImg06 from "@/assets/portfolio/africa-tomorrow/06-presentation-layered.jpg";
-import africaTomorrowImg07 from "@/assets/portfolio/africa-tomorrow/07-desktop-inner2.jpg";
-import africaTomorrowImg08 from "@/assets/portfolio/africa-tomorrow/08-mobile-inner.jpg";
 import africaTomorrowImg09 from "@/assets/portfolio/africa-tomorrow/09-presentation-split.jpg";
-import awaAutoMallImg01 from "@/assets/portfolio/awa-auto-mall/01-desktop-hero.jpg";
-import awaAutoMallImg02 from "@/assets/portfolio/awa-auto-mall/02-desktop-inner.jpg";
-import awaAutoMallImg03 from "@/assets/portfolio/awa-auto-mall/03-mobile-hero.jpg";
 import awaAutoMallImg04 from "@/assets/portfolio/awa-auto-mall/04-presentation-browser.jpg";
 import awaAutoMallImg05 from "@/assets/portfolio/awa-auto-mall/05-presentation-desktop-mobile.jpg";
 import awaAutoMallImg06 from "@/assets/portfolio/awa-auto-mall/06-presentation-layered.jpg";
-import awaAutoMallImg07 from "@/assets/portfolio/awa-auto-mall/07-desktop-inner2.jpg";
-import awaAutoMallImg08 from "@/assets/portfolio/awa-auto-mall/08-mobile-inner.jpg";
 import awaAutoMallImg09 from "@/assets/portfolio/awa-auto-mall/09-presentation-split.jpg";
-import catGlobalImg01 from "@/assets/portfolio/cat-global/01-desktop-hero.jpg";
-import catGlobalImg02 from "@/assets/portfolio/cat-global/02-desktop-inner.jpg";
-import catGlobalImg03 from "@/assets/portfolio/cat-global/03-mobile-hero.jpg";
 import catGlobalImg04 from "@/assets/portfolio/cat-global/04-presentation-browser.jpg";
 import catGlobalImg05 from "@/assets/portfolio/cat-global/05-presentation-desktop-mobile.jpg";
 import catGlobalImg06 from "@/assets/portfolio/cat-global/06-presentation-layered.jpg";
-import catGlobalImg07 from "@/assets/portfolio/cat-global/07-desktop-inner2.jpg";
-import catGlobalImg08 from "@/assets/portfolio/cat-global/08-mobile-inner.jpg";
 import catGlobalImg09 from "@/assets/portfolio/cat-global/09-presentation-split.jpg";
-import easeNGraceAutosImg01 from "@/assets/portfolio/ease-n-grace-autos/01-desktop-hero.jpg";
-import easeNGraceAutosImg02 from "@/assets/portfolio/ease-n-grace-autos/02-desktop-inner.jpg";
-import easeNGraceAutosImg03 from "@/assets/portfolio/ease-n-grace-autos/03-mobile-hero.jpg";
 import easeNGraceAutosImg04 from "@/assets/portfolio/ease-n-grace-autos/04-presentation-browser.jpg";
 import easeNGraceAutosImg05 from "@/assets/portfolio/ease-n-grace-autos/05-presentation-desktop-mobile.jpg";
 import easeNGraceAutosImg06 from "@/assets/portfolio/ease-n-grace-autos/06-presentation-layered.jpg";
-import easeNGraceAutosImg07 from "@/assets/portfolio/ease-n-grace-autos/07-desktop-inner2.jpg";
-import easeNGraceAutosImg08 from "@/assets/portfolio/ease-n-grace-autos/08-mobile-inner.jpg";
 import easeNGraceAutosImg09 from "@/assets/portfolio/ease-n-grace-autos/09-presentation-split.jpg";
-import ekoConnectConciergeImg01 from "@/assets/portfolio/eko-connect-concierge/01-desktop-hero.jpg";
-import ekoConnectConciergeImg02 from "@/assets/portfolio/eko-connect-concierge/02-desktop-inner.jpg";
-import ekoConnectConciergeImg03 from "@/assets/portfolio/eko-connect-concierge/03-mobile-hero.jpg";
 import ekoConnectConciergeImg04 from "@/assets/portfolio/eko-connect-concierge/04-presentation-browser.jpg";
 import ekoConnectConciergeImg05 from "@/assets/portfolio/eko-connect-concierge/05-presentation-desktop-mobile.jpg";
 import ekoConnectConciergeImg06 from "@/assets/portfolio/eko-connect-concierge/06-presentation-layered.jpg";
-import ekoConnectConciergeImg07 from "@/assets/portfolio/eko-connect-concierge/07-desktop-inner2.jpg";
-import ekoConnectConciergeImg08 from "@/assets/portfolio/eko-connect-concierge/08-mobile-inner.jpg";
 import ekoConnectConciergeImg09 from "@/assets/portfolio/eko-connect-concierge/09-presentation-split.jpg";
-import floraAndCreationsImg01 from "@/assets/portfolio/flora-and-creations/01-desktop-hero.jpg";
-import floraAndCreationsImg02 from "@/assets/portfolio/flora-and-creations/02-desktop-inner.jpg";
-import floraAndCreationsImg03 from "@/assets/portfolio/flora-and-creations/03-mobile-hero.jpg";
 import floraAndCreationsImg04 from "@/assets/portfolio/flora-and-creations/04-presentation-browser.jpg";
 import floraAndCreationsImg05 from "@/assets/portfolio/flora-and-creations/05-presentation-desktop-mobile.jpg";
 import floraAndCreationsImg06 from "@/assets/portfolio/flora-and-creations/06-presentation-layered.jpg";
-import floraAndCreationsImg07 from "@/assets/portfolio/flora-and-creations/07-desktop-inner2.jpg";
-import floraAndCreationsImg08 from "@/assets/portfolio/flora-and-creations/08-mobile-inner.jpg";
 import floraAndCreationsImg09 from "@/assets/portfolio/flora-and-creations/09-presentation-split.jpg";
-import jilmekConstructionsImg01 from "@/assets/portfolio/jilmek-constructions/01-desktop-hero.jpg";
-import jilmekConstructionsImg02 from "@/assets/portfolio/jilmek-constructions/02-desktop-inner.jpg";
-import jilmekConstructionsImg03 from "@/assets/portfolio/jilmek-constructions/03-mobile-hero.jpg";
 import jilmekConstructionsImg04 from "@/assets/portfolio/jilmek-constructions/04-presentation-browser.jpg";
 import jilmekConstructionsImg05 from "@/assets/portfolio/jilmek-constructions/05-presentation-desktop-mobile.jpg";
 import jilmekConstructionsImg06 from "@/assets/portfolio/jilmek-constructions/06-presentation-layered.jpg";
-import jilmekConstructionsImg07 from "@/assets/portfolio/jilmek-constructions/07-desktop-inner2.jpg";
-import jilmekConstructionsImg08 from "@/assets/portfolio/jilmek-constructions/08-mobile-inner.jpg";
 import jilmekConstructionsImg09 from "@/assets/portfolio/jilmek-constructions/09-presentation-split.jpg";
-import joyaboEduConsultImg01 from "@/assets/portfolio/joyabo-edu-consult/01-desktop-hero.jpg";
-import joyaboEduConsultImg02 from "@/assets/portfolio/joyabo-edu-consult/02-desktop-inner.jpg";
-import joyaboEduConsultImg03 from "@/assets/portfolio/joyabo-edu-consult/03-mobile-hero.jpg";
 import joyaboEduConsultImg04 from "@/assets/portfolio/joyabo-edu-consult/04-presentation-browser.jpg";
 import joyaboEduConsultImg05 from "@/assets/portfolio/joyabo-edu-consult/05-presentation-desktop-mobile.jpg";
 import joyaboEduConsultImg06 from "@/assets/portfolio/joyabo-edu-consult/06-presentation-layered.jpg";
-import joyaboEduConsultImg07 from "@/assets/portfolio/joyabo-edu-consult/07-desktop-inner2.jpg";
-import joyaboEduConsultImg08 from "@/assets/portfolio/joyabo-edu-consult/08-mobile-inner.jpg";
 import joyaboEduConsultImg09 from "@/assets/portfolio/joyabo-edu-consult/09-presentation-split.jpg";
-import lianaFlowersImg01 from "@/assets/portfolio/liana-flowers/01-desktop-hero.jpg";
-import lianaFlowersImg02 from "@/assets/portfolio/liana-flowers/02-desktop-inner.jpg";
-import lianaFlowersImg03 from "@/assets/portfolio/liana-flowers/03-mobile-hero.jpg";
 import lianaFlowersImg04 from "@/assets/portfolio/liana-flowers/04-presentation-browser.jpg";
 import lianaFlowersImg05 from "@/assets/portfolio/liana-flowers/05-presentation-desktop-mobile.jpg";
 import lianaFlowersImg06 from "@/assets/portfolio/liana-flowers/06-presentation-layered.jpg";
-import lianaFlowersImg07 from "@/assets/portfolio/liana-flowers/07-desktop-inner2.jpg";
-import lianaFlowersImg08 from "@/assets/portfolio/liana-flowers/08-mobile-inner.jpg";
 import lianaFlowersImg09 from "@/assets/portfolio/liana-flowers/09-presentation-split.jpg";
-import mandariConstructionSuppliesImg01 from "@/assets/portfolio/mandari-construction-supplies/01-desktop-hero.jpg";
-import mandariConstructionSuppliesImg02 from "@/assets/portfolio/mandari-construction-supplies/02-desktop-inner.jpg";
-import mandariConstructionSuppliesImg03 from "@/assets/portfolio/mandari-construction-supplies/03-mobile-hero.jpg";
 import mandariConstructionSuppliesImg04 from "@/assets/portfolio/mandari-construction-supplies/04-presentation-browser.jpg";
 import mandariConstructionSuppliesImg05 from "@/assets/portfolio/mandari-construction-supplies/05-presentation-desktop-mobile.jpg";
 import mandariConstructionSuppliesImg06 from "@/assets/portfolio/mandari-construction-supplies/06-presentation-layered.jpg";
-import mandariConstructionSuppliesImg07 from "@/assets/portfolio/mandari-construction-supplies/07-desktop-inner2.jpg";
-import mandariConstructionSuppliesImg08 from "@/assets/portfolio/mandari-construction-supplies/08-mobile-inner.jpg";
 import mandariConstructionSuppliesImg09 from "@/assets/portfolio/mandari-construction-supplies/09-presentation-split.jpg";
-import maybenEngineeringImg01 from "@/assets/portfolio/mayben-engineering/01-desktop-hero.jpg";
-import maybenEngineeringImg02 from "@/assets/portfolio/mayben-engineering/02-desktop-inner.jpg";
-import maybenEngineeringImg03 from "@/assets/portfolio/mayben-engineering/03-mobile-hero.jpg";
 import maybenEngineeringImg04 from "@/assets/portfolio/mayben-engineering/04-presentation-browser.jpg";
 import maybenEngineeringImg05 from "@/assets/portfolio/mayben-engineering/05-presentation-desktop-mobile.jpg";
 import maybenEngineeringImg06 from "@/assets/portfolio/mayben-engineering/06-presentation-layered.jpg";
-import maybenEngineeringImg07 from "@/assets/portfolio/mayben-engineering/07-desktop-inner2.jpg";
-import maybenEngineeringImg08 from "@/assets/portfolio/mayben-engineering/08-mobile-inner.jpg";
 import maybenEngineeringImg09 from "@/assets/portfolio/mayben-engineering/09-presentation-split.jpg";
-import micdebGlobalMotorsImg01 from "@/assets/portfolio/micdeb-global-motors/01-desktop-hero.jpg";
-import micdebGlobalMotorsImg02 from "@/assets/portfolio/micdeb-global-motors/02-desktop-inner.jpg";
-import micdebGlobalMotorsImg03 from "@/assets/portfolio/micdeb-global-motors/03-mobile-hero.jpg";
 import micdebGlobalMotorsImg04 from "@/assets/portfolio/micdeb-global-motors/04-presentation-browser.jpg";
 import micdebGlobalMotorsImg05 from "@/assets/portfolio/micdeb-global-motors/05-presentation-desktop-mobile.jpg";
 import micdebGlobalMotorsImg06 from "@/assets/portfolio/micdeb-global-motors/06-presentation-layered.jpg";
-import micdebGlobalMotorsImg07 from "@/assets/portfolio/micdeb-global-motors/07-desktop-inner2.jpg";
-import micdebGlobalMotorsImg08 from "@/assets/portfolio/micdeb-global-motors/08-mobile-inner.jpg";
 import micdebGlobalMotorsImg09 from "@/assets/portfolio/micdeb-global-motors/09-presentation-split.jpg";
-import ovcConstructionsImg01 from "@/assets/portfolio/ovc-constructions/01-desktop-hero.jpg";
-import ovcConstructionsImg02 from "@/assets/portfolio/ovc-constructions/02-desktop-inner.jpg";
-import ovcConstructionsImg03 from "@/assets/portfolio/ovc-constructions/03-mobile-hero.jpg";
 import ovcConstructionsImg04 from "@/assets/portfolio/ovc-constructions/04-presentation-browser.jpg";
 import ovcConstructionsImg05 from "@/assets/portfolio/ovc-constructions/05-presentation-desktop-mobile.jpg";
 import ovcConstructionsImg06 from "@/assets/portfolio/ovc-constructions/06-presentation-layered.jpg";
-import ovcConstructionsImg07 from "@/assets/portfolio/ovc-constructions/07-desktop-inner2.jpg";
-import ovcConstructionsImg08 from "@/assets/portfolio/ovc-constructions/08-mobile-inner.jpg";
 import ovcConstructionsImg09 from "@/assets/portfolio/ovc-constructions/09-presentation-split.jpg";
-import samanadeCrdImg01 from "@/assets/portfolio/samanade-crd/01-desktop-hero.jpg";
-import samanadeCrdImg02 from "@/assets/portfolio/samanade-crd/02-desktop-inner.jpg";
-import samanadeCrdImg03 from "@/assets/portfolio/samanade-crd/03-mobile-hero.jpg";
 import samanadeCrdImg04 from "@/assets/portfolio/samanade-crd/04-presentation-browser.jpg";
 import samanadeCrdImg05 from "@/assets/portfolio/samanade-crd/05-presentation-desktop-mobile.jpg";
 import samanadeCrdImg06 from "@/assets/portfolio/samanade-crd/06-presentation-layered.jpg";
-import samanadeCrdImg07 from "@/assets/portfolio/samanade-crd/07-desktop-inner2.jpg";
-import samanadeCrdImg08 from "@/assets/portfolio/samanade-crd/08-mobile-inner.jpg";
 import samanadeCrdImg09 from "@/assets/portfolio/samanade-crd/09-presentation-split.jpg";
-import swanilitaStudioImg01 from "@/assets/portfolio/swanilita-studio/01-desktop-hero.jpg";
-import swanilitaStudioImg02 from "@/assets/portfolio/swanilita-studio/02-desktop-inner.jpg";
-import swanilitaStudioImg03 from "@/assets/portfolio/swanilita-studio/03-mobile-hero.jpg";
 import swanilitaStudioImg04 from "@/assets/portfolio/swanilita-studio/04-presentation-browser.jpg";
 import swanilitaStudioImg05 from "@/assets/portfolio/swanilita-studio/05-presentation-desktop-mobile.jpg";
 import swanilitaStudioImg06 from "@/assets/portfolio/swanilita-studio/06-presentation-layered.jpg";
-import swanilitaStudioImg07 from "@/assets/portfolio/swanilita-studio/07-desktop-inner2.jpg";
-import swanilitaStudioImg08 from "@/assets/portfolio/swanilita-studio/08-mobile-inner.jpg";
 import swanilitaStudioImg09 from "@/assets/portfolio/swanilita-studio/09-presentation-split.jpg";
-import thmWellnessCompanyImg01 from "@/assets/portfolio/thm-wellness-company/01-desktop-hero.jpg";
-import thmWellnessCompanyImg02 from "@/assets/portfolio/thm-wellness-company/02-desktop-inner.jpg";
-import thmWellnessCompanyImg03 from "@/assets/portfolio/thm-wellness-company/03-mobile-hero.jpg";
 import thmWellnessCompanyImg04 from "@/assets/portfolio/thm-wellness-company/04-presentation-browser.jpg";
 import thmWellnessCompanyImg05 from "@/assets/portfolio/thm-wellness-company/05-presentation-desktop-mobile.jpg";
 import thmWellnessCompanyImg06 from "@/assets/portfolio/thm-wellness-company/06-presentation-layered.jpg";
-import thmWellnessCompanyImg07 from "@/assets/portfolio/thm-wellness-company/07-desktop-inner2.jpg";
-import thmWellnessCompanyImg08 from "@/assets/portfolio/thm-wellness-company/08-mobile-inner.jpg";
 import thmWellnessCompanyImg09 from "@/assets/portfolio/thm-wellness-company/09-presentation-split.jpg";
-import uruhuSolutionsImg01 from "@/assets/portfolio/uruhu-solutions/01-desktop-hero.jpg";
-import uruhuSolutionsImg02 from "@/assets/portfolio/uruhu-solutions/02-desktop-inner.jpg";
-import uruhuSolutionsImg03 from "@/assets/portfolio/uruhu-solutions/03-mobile-hero.jpg";
 import uruhuSolutionsImg04 from "@/assets/portfolio/uruhu-solutions/04-presentation-browser.jpg";
 import uruhuSolutionsImg05 from "@/assets/portfolio/uruhu-solutions/05-presentation-desktop-mobile.jpg";
 import uruhuSolutionsImg06 from "@/assets/portfolio/uruhu-solutions/06-presentation-layered.jpg";
-import uruhuSolutionsImg07 from "@/assets/portfolio/uruhu-solutions/07-desktop-inner2.jpg";
-import uruhuSolutionsImg08 from "@/assets/portfolio/uruhu-solutions/08-mobile-inner.jpg";
 import uruhuSolutionsImg09 from "@/assets/portfolio/uruhu-solutions/09-presentation-split.jpg";
-import woodCoffieFurnitureWorksImg01 from "@/assets/portfolio/wood-coffie-furniture-works/01-desktop-hero.jpg";
-import woodCoffieFurnitureWorksImg02 from "@/assets/portfolio/wood-coffie-furniture-works/02-desktop-inner.jpg";
-import woodCoffieFurnitureWorksImg03 from "@/assets/portfolio/wood-coffie-furniture-works/03-mobile-hero.jpg";
 import woodCoffieFurnitureWorksImg04 from "@/assets/portfolio/wood-coffie-furniture-works/04-presentation-browser.jpg";
 import woodCoffieFurnitureWorksImg05 from "@/assets/portfolio/wood-coffie-furniture-works/05-presentation-desktop-mobile.jpg";
 import woodCoffieFurnitureWorksImg06 from "@/assets/portfolio/wood-coffie-furniture-works/06-presentation-layered.jpg";
-import woodCoffieFurnitureWorksImg07 from "@/assets/portfolio/wood-coffie-furniture-works/07-desktop-inner2.jpg";
-import woodCoffieFurnitureWorksImg08 from "@/assets/portfolio/wood-coffie-furniture-works/08-mobile-inner.jpg";
 import woodCoffieFurnitureWorksImg09 from "@/assets/portfolio/wood-coffie-furniture-works/09-presentation-split.jpg";
-import zunanyasLuxuryImg01 from "@/assets/portfolio/zunanyas-luxury/01-desktop-hero.jpg";
-import zunanyasLuxuryImg02 from "@/assets/portfolio/zunanyas-luxury/02-desktop-inner.jpg";
-import zunanyasLuxuryImg03 from "@/assets/portfolio/zunanyas-luxury/03-mobile-hero.jpg";
 import zunanyasLuxuryImg04 from "@/assets/portfolio/zunanyas-luxury/04-presentation-browser.jpg";
 import zunanyasLuxuryImg05 from "@/assets/portfolio/zunanyas-luxury/05-presentation-desktop-mobile.jpg";
 import zunanyasLuxuryImg06 from "@/assets/portfolio/zunanyas-luxury/06-presentation-layered.jpg";
-import zunanyasLuxuryImg07 from "@/assets/portfolio/zunanyas-luxury/07-desktop-inner2.jpg";
-import zunanyasLuxuryImg08 from "@/assets/portfolio/zunanyas-luxury/08-mobile-inner.jpg";
 import zunanyasLuxuryImg09 from "@/assets/portfolio/zunanyas-luxury/09-presentation-split.jpg";
 
 // ── Social Media Assets ──────────────────────────────────────────────────────
@@ -234,7 +139,7 @@ const ALL_PROJECTS = [
     title: "Eko Connect Concierge",
     category: "Web Design",
     image: ekoConnectConciergeImg05,
-    gallery: [ekoConnectConciergeImg01, ekoConnectConciergeImg02, ekoConnectConciergeImg03, ekoConnectConciergeImg04, ekoConnectConciergeImg05, ekoConnectConciergeImg06, ekoConnectConciergeImg07, ekoConnectConciergeImg08, ekoConnectConciergeImg09],
+    gallery: [ekoConnectConciergeImg04, ekoConnectConciergeImg05, ekoConnectConciergeImg06, ekoConnectConciergeImg09],
     link: "https://www.ekoconnectconcierge.com.ng/",
     description: "Professional concierge services platform with seamless booking and customer management.",
     fullDescription:
@@ -260,7 +165,7 @@ const ALL_PROJECTS = [
     title: "Liana Flowers",
     category: "E-Commerce",
     image: lianaFlowersImg05,
-    gallery: [lianaFlowersImg01, lianaFlowersImg02, lianaFlowersImg03, lianaFlowersImg04, lianaFlowersImg05, lianaFlowersImg06, lianaFlowersImg07, lianaFlowersImg08, lianaFlowersImg09],
+    gallery: [lianaFlowersImg04, lianaFlowersImg05, lianaFlowersImg06, lianaFlowersImg09],
     link: "https://www.liananaflowers.com.ng",
     description: "Premium flower delivery service with elegant design and a simple, seamless checkout experience.",
     fullDescription:
@@ -286,7 +191,7 @@ const ALL_PROJECTS = [
     title: "CAT Global",
     category: "Corporate Website",
     image: catGlobalImg05,
-    gallery: [catGlobalImg01, catGlobalImg02, catGlobalImg03, catGlobalImg04, catGlobalImg05, catGlobalImg06, catGlobalImg07, catGlobalImg08, catGlobalImg09],
+    gallery: [catGlobalImg04, catGlobalImg05, catGlobalImg06, catGlobalImg09],
     link: "https://www.cat-ag.com/",
     description: "Modern corporate website showcasing professional services and company expertise.",
     fullDescription:
@@ -312,7 +217,7 @@ const ALL_PROJECTS = [
     title: "Uruhu Solutions",
     category: "Web Design",
     image: uruhuSolutionsImg05,
-    gallery: [uruhuSolutionsImg01, uruhuSolutionsImg02, uruhuSolutionsImg03, uruhuSolutionsImg04, uruhuSolutionsImg05, uruhuSolutionsImg06, uruhuSolutionsImg07, uruhuSolutionsImg08, uruhuSolutionsImg09],
+    gallery: [uruhuSolutionsImg04, uruhuSolutionsImg05, uruhuSolutionsImg06, uruhuSolutionsImg09],
     link: "https://uruhusolutions.com.ng/",
     description: "Comprehensive business solutions platform with modern design and client-focused approach.",
     fullDescription:
@@ -338,7 +243,7 @@ const ALL_PROJECTS = [
     title: "THM Wellness Company",
     category: "Wellness & Health",
     image: thmWellnessCompanyImg05,
-    gallery: [thmWellnessCompanyImg01, thmWellnessCompanyImg02, thmWellnessCompanyImg03, thmWellnessCompanyImg04, thmWellnessCompanyImg05, thmWellnessCompanyImg06, thmWellnessCompanyImg07, thmWellnessCompanyImg08, thmWellnessCompanyImg09],
+    gallery: [thmWellnessCompanyImg04, thmWellnessCompanyImg05, thmWellnessCompanyImg06, thmWellnessCompanyImg09],
     link: "https://www.thmwellnessco.com.ng/",
     description: "Holistic wellness platform offering counseling, therapy, life coaching, and healing services to clients online and globally.",
     fullDescription:
@@ -364,7 +269,7 @@ const ALL_PROJECTS = [
     title: "Zunanya's Luxury",
     category: "E-Commerce",
     image: zunanyasLuxuryImg05,
-    gallery: [zunanyasLuxuryImg01, zunanyasLuxuryImg02, zunanyasLuxuryImg03, zunanyasLuxuryImg04, zunanyasLuxuryImg05, zunanyasLuxuryImg06, zunanyasLuxuryImg07, zunanyasLuxuryImg08, zunanyasLuxuryImg09],
+    gallery: [zunanyasLuxuryImg04, zunanyasLuxuryImg05, zunanyasLuxuryImg06, zunanyasLuxuryImg09],
     link: "https://zunanyasluxury.com.ng",
     description: "Premium fashion, fragrance, and art platform offering curated elegance and authentic luxury products.",
     fullDescription:
@@ -389,7 +294,7 @@ const ALL_PROJECTS = [
     title: "Swanilita Studio",
     category: "Beauty & Wellness",
     image: swanilitaStudioImg05,
-    gallery: [swanilitaStudioImg01, swanilitaStudioImg02, swanilitaStudioImg03, swanilitaStudioImg04, swanilitaStudioImg05, swanilitaStudioImg06, swanilitaStudioImg07, swanilitaStudioImg08, swanilitaStudioImg09],
+    gallery: [swanilitaStudioImg04, swanilitaStudioImg05, swanilitaStudioImg06, swanilitaStudioImg09],
     link: "https://swanilitastudio.com.ng",
     description: "Kaduna's premier piercing studio offering professional piercing services and premium jewelry.",
     fullDescription:
@@ -414,7 +319,7 @@ const ALL_PROJECTS = [
     title: "Mayben Engineering",
     category: "Agricultural Machinery",
     image: maybenEngineeringImg05,
-    gallery: [maybenEngineeringImg01, maybenEngineeringImg02, maybenEngineeringImg03, maybenEngineeringImg04, maybenEngineeringImg05, maybenEngineeringImg06, maybenEngineeringImg07, maybenEngineeringImg08, maybenEngineeringImg09],
+    gallery: [maybenEngineeringImg04, maybenEngineeringImg05, maybenEngineeringImg06, maybenEngineeringImg09],
     link: "https://maybenengineering.com/",
     description: "Ghanaian company specializing in precision-fabricated agricultural machinery, including automated feed mixing machines.",
     fullDescription:
@@ -440,7 +345,7 @@ const ALL_PROJECTS = [
     title: "MicDeb Global Motors",
     category: "Automotive",
     image: micdebGlobalMotorsImg05,
-    gallery: [micdebGlobalMotorsImg01, micdebGlobalMotorsImg02, micdebGlobalMotorsImg03, micdebGlobalMotorsImg04, micdebGlobalMotorsImg05, micdebGlobalMotorsImg06, micdebGlobalMotorsImg07, micdebGlobalMotorsImg08, micdebGlobalMotorsImg09],
+    gallery: [micdebGlobalMotorsImg04, micdebGlobalMotorsImg05, micdebGlobalMotorsImg06, micdebGlobalMotorsImg09],
     link: "https://micdebglobalmotors.com.ng",
     description: "Lagos-based car importer specializing in brand new and pre-owned German, American, and Dubai spec vehicles.",
     fullDescription:
@@ -465,7 +370,7 @@ const ALL_PROJECTS = [
     title: "Joyabo Edu Consult",
     category: "Education Consulting",
     image: joyaboEduConsultImg05,
-    gallery: [joyaboEduConsultImg01, joyaboEduConsultImg02, joyaboEduConsultImg03, joyaboEduConsultImg04, joyaboEduConsultImg05, joyaboEduConsultImg06, joyaboEduConsultImg07, joyaboEduConsultImg08, joyaboEduConsultImg09],
+    gallery: [joyaboEduConsultImg04, joyaboEduConsultImg05, joyaboEduConsultImg06, joyaboEduConsultImg09],
     link: "https://joyaboeduconsult.com",
     description: "Ghanaian educational consultancy connecting individuals to global work, study, and travel opportunities.",
     fullDescription:
@@ -491,7 +396,7 @@ const ALL_PROJECTS = [
     title: "Mandari Construction Supplies",
     category: "Construction Supplies",
     image: mandariConstructionSuppliesImg05,
-    gallery: [mandariConstructionSuppliesImg01, mandariConstructionSuppliesImg02, mandariConstructionSuppliesImg03, mandariConstructionSuppliesImg04, mandariConstructionSuppliesImg05, mandariConstructionSuppliesImg06, mandariConstructionSuppliesImg07, mandariConstructionSuppliesImg08, mandariConstructionSuppliesImg09],
+    gallery: [mandariConstructionSuppliesImg04, mandariConstructionSuppliesImg05, mandariConstructionSuppliesImg06, mandariConstructionSuppliesImg09],
     link: "https://mandariconstructionsupplies.com/",
     description: "A Ghana-wide construction supplies platform for materials, chemicals, formworks, and rentals.",
     fullDescription:
@@ -512,7 +417,7 @@ const ALL_PROJECTS = [
     title: "Africa Tomorrow",
     category: "Education & AI",
     image: africaTomorrowImg05,
-    gallery: [africaTomorrowImg01, africaTomorrowImg02, africaTomorrowImg03, africaTomorrowImg04, africaTomorrowImg05, africaTomorrowImg06, africaTomorrowImg07, africaTomorrowImg08, africaTomorrowImg09],
+    gallery: [africaTomorrowImg04, africaTomorrowImg05, africaTomorrowImg06, africaTomorrowImg09],
     link: "https://africantomorrow.com/",
     description: "A bold learning platform helping Africa’s next generation build practical AI skills.",
     fullDescription: "Africa Tomorrow needed a clear platform for its AI learning mission. We shaped the experience around the learner journey: understand the opportunity, explore the programme, and take the next step.",
@@ -531,7 +436,7 @@ const ALL_PROJECTS = [
     title: "Ease n Grace Autos",
     category: "Automotive",
     image: easeNGraceAutosImg05,
-    gallery: [easeNGraceAutosImg01, easeNGraceAutosImg02, easeNGraceAutosImg03, easeNGraceAutosImg04, easeNGraceAutosImg05, easeNGraceAutosImg06, easeNGraceAutosImg07, easeNGraceAutosImg08, easeNGraceAutosImg09],
+    gallery: [easeNGraceAutosImg04, easeNGraceAutosImg05, easeNGraceAutosImg06, easeNGraceAutosImg09],
     link: "https://easengrace.com/",
     description: "A polished Ghanaian mobility platform for reliable car hire and airport transfers.",
     fullDescription: "Ease n Grace Autos needed a simple digital route from travel intent to booking. We positioned the service around reliability, clear vehicle choices, and easy contact.",
@@ -550,7 +455,7 @@ const ALL_PROJECTS = [
     title: "Wood Coffie Furniture Works",
     category: "Furniture & Interiors",
     image: woodCoffieFurnitureWorksImg05,
-    gallery: [woodCoffieFurnitureWorksImg01, woodCoffieFurnitureWorksImg02, woodCoffieFurnitureWorksImg03, woodCoffieFurnitureWorksImg04, woodCoffieFurnitureWorksImg05, woodCoffieFurnitureWorksImg06, woodCoffieFurnitureWorksImg07, woodCoffieFurnitureWorksImg08, woodCoffieFurnitureWorksImg09],
+    gallery: [woodCoffieFurnitureWorksImg04, woodCoffieFurnitureWorksImg05, woodCoffieFurnitureWorksImg06, woodCoffieFurnitureWorksImg09],
     link: "https://www.woodcoffiefurnitureworks.com/",
     description: "A premium Ghanaian furniture site built to showcase custom craft and considered spaces.",
     fullDescription: "Wood Coffie Furniture Works needed its online presence to communicate the quality behind its furniture. The experience gives the craft, materials, and finished spaces more room to speak.",
@@ -569,7 +474,7 @@ const ALL_PROJECTS = [
     title: "Samanade C.R.D Enterprise",
     category: "Construction & Interiors",
     image: samanadeCrdImg05,
-    gallery: [samanadeCrdImg01, samanadeCrdImg02, samanadeCrdImg03, samanadeCrdImg04, samanadeCrdImg05, samanadeCrdImg06, samanadeCrdImg07, samanadeCrdImg08, samanadeCrdImg09],
+    gallery: [samanadeCrdImg04, samanadeCrdImg05, samanadeCrdImg06, samanadeCrdImg09],
     link: "https://www.samanadecrd.com/",
     description: "A complete construction and fabrication showcase for a growing Ghanaian enterprise.",
     fullDescription: "Samanade C.R.D brings construction, drafting, fabrication, interiors, and rentals together. The website turns that broad capability into a clear route through services, work, and contact.",
@@ -589,7 +494,7 @@ const ALL_PROJECTS = [
     title: "Awa Auto Mall",
     category: "Automotive",
     image: awaAutoMallImg05,
-    gallery: [awaAutoMallImg01, awaAutoMallImg02, awaAutoMallImg03, awaAutoMallImg04, awaAutoMallImg05, awaAutoMallImg06, awaAutoMallImg07, awaAutoMallImg08, awaAutoMallImg09],
+    gallery: [awaAutoMallImg04, awaAutoMallImg05, awaAutoMallImg06, awaAutoMallImg09],
     link: "https://www.awaautos.com/",
     description: "A car sourcing website helping buyers in Ghana, Nigeria, and the UAE order vehicles from China.",
     fullDescription: "Awa Auto Mall is a Guangzhou based vehicle sourcing business connecting buyers with cars and spare parts from China. The website presents searchable vehicle options and a clear sourcing request journey, from sending a make, model, and budget to reviewing details and confirming delivery arrangements.",
@@ -608,7 +513,7 @@ const ALL_PROJECTS = [
     title: "Flora and Creations",
     category: "Florist & Gifts",
     image: floraAndCreationsImg05,
-    gallery: [floraAndCreationsImg01, floraAndCreationsImg02, floraAndCreationsImg03, floraAndCreationsImg04, floraAndCreationsImg05, floraAndCreationsImg06, floraAndCreationsImg07, floraAndCreationsImg08, floraAndCreationsImg09],
+    gallery: [floraAndCreationsImg04, floraAndCreationsImg05, floraAndCreationsImg06, floraAndCreationsImg09],
     link: "https://www.floraandcreations.com/",
     description: "An Abuja florist website presenting fresh bouquets and floral gifts, with same day delivery enquiries.",
     fullDescription: "Flora and Creations is an Abuja based florist offering fresh roses, bouquets, wreaths, and gift items, with same day delivery promoted through its social channels. The website brings the floral collections into one place and gives customers a direct path to enquire and order.",
@@ -627,7 +532,7 @@ const ALL_PROJECTS = [
     title: "Jilmek Constructions",
     category: "Roofing & Construction",
     image: jilmekConstructionsImg05,
-    gallery: [jilmekConstructionsImg01, jilmekConstructionsImg02, jilmekConstructionsImg03, jilmekConstructionsImg04, jilmekConstructionsImg05, jilmekConstructionsImg06, jilmekConstructionsImg07, jilmekConstructionsImg08, jilmekConstructionsImg09],
+    gallery: [jilmekConstructionsImg04, jilmekConstructionsImg05, jilmekConstructionsImg06, jilmekConstructionsImg09],
     link: "https://www.jilmekroofingandconstruction.com/",
     description: "A Techiman, Ghana roofing and construction website with roofing profiles, services, property listings, and free estimate requests.",
     fullDescription: "JILMEK Roofing and Construction Ltd provides roofing, general construction, finishing works, and real estate services in Ghana and beyond, from roofing sheet supply and installation to complete building projects. The website presents roofing profiles including Long Span, Self-Lock, IBR, and IDT, alongside construction services, property listings, and free consultation and quotation requests.",
@@ -646,7 +551,7 @@ const ALL_PROJECTS = [
     title: "Ovc Constructions",
     category: "Construction & Finishing",
     image: ovcConstructionsImg05,
-    gallery: [ovcConstructionsImg01, ovcConstructionsImg02, ovcConstructionsImg03, ovcConstructionsImg04, ovcConstructionsImg05, ovcConstructionsImg06, ovcConstructionsImg07, ovcConstructionsImg08, ovcConstructionsImg09],
+    gallery: [ovcConstructionsImg04, ovcConstructionsImg05, ovcConstructionsImg06, ovcConstructionsImg09],
     link: "https://www.ovcconstructions.com/",
     description: "A Nigeria and Ghana construction and architectural finishing website with services, project gallery, and enquiry pathways.",
     fullDescription: "OVC, Okechukwu Venatius Chibuike Ltd, provides construction, architectural finishing, and building maintenance services across Nigeria and Ghana, including painting and design, wall screeding, wallpaper installation, stucco finishing, paint production and sales, general construction, site supervision, contracting, and project management. The website organises the full service directory and project gallery around clear enquiry pathways.",
