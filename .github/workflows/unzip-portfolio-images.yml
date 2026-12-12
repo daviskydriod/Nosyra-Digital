@@ -17,9 +17,11 @@ jobs:
 
       - name: Unzip portfolio images at repo root
         run: |
-          test -f nosyra-portfolio-images.zip
-          unzip -o nosyra-portfolio-images.zip
-          rm nosyra-portfolio-images.zip
+          for part in nosyra-portfolio-images-part1.zip nosyra-portfolio-images-part2.zip nosyra-portfolio-images-part3.zip nosyra-portfolio-images-part4.zip; do
+            test -f "$part"
+            unzip -o "$part"
+            rm "$part"
+          done
           rm .github/workflows/unzip-portfolio-images.yml
           count=$(find src/assets/portfolio -name '*.jpg' | wc -l)
           echo "Portfolio jpg count: $count"
